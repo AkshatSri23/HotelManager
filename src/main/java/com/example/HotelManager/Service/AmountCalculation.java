@@ -4,7 +4,7 @@ import com.example.HotelManager.Entity.Customer;
 
 public class AmountCalculation {
 
-    public int AmountCalculation(Customer customer){
+    public int payment(Customer customer){
 
         int floor= customer.getRoom_No()/100;
 
@@ -24,7 +24,7 @@ public class AmountCalculation {
         if(customer.isSea_facing())
             amount=amount+1000;
 
-        Customer.setAmount(amount);
+        customer.setAmount(amount);
         return amount;
     }
 
