@@ -2,7 +2,10 @@ package com.example.HotelManager.Service;
 
 import com.example.HotelManager.Entity.Customer;
 import com.example.HotelManager.Repository.CustomerRepository;
+import org.springframework.stereotype.Component;
+import org.springframework.stereotype.Service;
 
+@Component
 public class PaymentService {
 
     private CustomerRepository customerRepository;

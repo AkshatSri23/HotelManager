@@ -1,10 +1,13 @@
 package com.example.HotelManager.Service;
 
 import com.example.HotelManager.Entity.Customer;
+import org.springframework.stereotype.Component;
+import org.springframework.stereotype.Service;
 
+@Component
 public class AmountCalculation {
 
-    public int payment(Customer customer){
+    public void payment(Customer customer){
 
         int floor= customer.getRoom_No()/100;
 
@@ -25,7 +28,6 @@ public class AmountCalculation {
             amount=amount+1000;
 
         customer.setAmount(amount);
-        return amount;
     }
 
 }

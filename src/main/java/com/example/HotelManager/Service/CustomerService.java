@@ -24,14 +24,20 @@ public class CustomerService {
 
 
 
-    public ResponseEntity<String> service(Customer customer){
+    public void service(Customer customer){
         boolean isAvailable =customerRepository.findByRoom_No(customer.getRoom_No());
 
         if(isAvailable)
-            return ResponseEntity.ok(popNotification.notAvailablePop());
+            popNotification.notAvailablePop();
         else
-        {
-            return ResponseEntity.ok(String.valueOf(amountCalculation.payment(customer)));
-        }
+            amountCalculation.payment(customer);
     }
+
+    public Customer getCustomer(int id){
+        return customerRepository.get(id);
     }
+
+    public void deleteCustomer(int Room_No, Customer customer){
+        customerRepository.delete(Room_No, customer);
+    }
+}

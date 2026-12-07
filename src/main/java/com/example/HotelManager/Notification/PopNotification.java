@@ -1,5 +1,8 @@
 package com.example.HotelManager.Notification;
 
+import org.springframework.stereotype.Component;
+
+@Component
 public class PopNotification {
 
     public String notAvailablePop()
